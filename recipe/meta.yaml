@@ -1,5 +1,5 @@
 {% set name = "django-viewflow" %}
-{% set version = "2.4.0" %}
+{% set version = "2.5.0" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: dbce804262f2d5d41d87383042670d1adf003d3952823742a2e35cfff7212768
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 4912b4f15542cdb9eadffd3719bf599bcd136ff09e9c4367f35364a4b7fa4c7d
 
 build:
   noarch: python
