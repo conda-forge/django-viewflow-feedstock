@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.5.1"
+  version: "2.5.2"
 
 package:
   name: django-viewflow
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/django-viewflow/django_viewflow-${{ version }}.tar.gz
-  sha256: 18615d4d32c3b960ed10858aa4b1565231883c630c9cb21e3ab99d981e662c9c
+  sha256: a72fb0e7702e984b7cf93f150c0d878633ec508ef22a07a4bbf758556428bd7c
 
 build:
   number: 0
